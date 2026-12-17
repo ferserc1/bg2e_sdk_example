@@ -5,6 +5,7 @@
 #include <BallZones.hpp>
 #include <bg2e/base/Log.hpp>
 #include <bg2e/scene/BoundingBox.hpp>
+#include <bg2e/scene/CharacterControllerComponent.hpp>
 
 #include <cmath>
 #include <filesystem>
@@ -105,6 +106,15 @@ void BallLauncher::simulationStarted()
 
     auto body = std::make_shared<bg2e::scene::RigidBodyComponent>();
     auto dynamics = body->settings();
+    auto player = scene()->activePlayer();
+    auto playerController = player ? player->ownerNode()->getComponent<bg2e::scene::CharacterControllerComponent>() : nullptr;
+    if (playerController)
+    {
+        // Prevents the ball to activate other triggers that are supposed to be activated only by the player
+        auto playerMask = playerController->settings().triggerMask;
+        dynamics.triggerMask = ~playerMask;
+    }
+
     dynamics.mode = bg2e::scene::RigidBodyComponent::Mode::Dynamic;
     body->setSettings(dynamics);
     ball->addComponent(body);
