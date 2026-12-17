@@ -9,28 +9,26 @@
           "children" : [],
           "components" : [
             {
-              "groundColor" : [
-                0.04,
-                0.035,
-                0.025,
-                1
-              ],
               "priority" : 0,
-              "skyHorizonColor" : [
-                0.55,
-                0.65,
-                0.8,
+              "transformMatrix" : [
+                0.7071068,
+                1.4901161e-08,
+                -0.7071068,
+                0,
+                0.105539024,
+                0.9887988,
+                0.10553903,
+                0,
+                0.6991864,
+                -0.14925468,
+                0.6991863,
+                0,
+                0,
+                5,
+                0,
                 1
               ],
-              "skyZenithColor" : [
-                0.06,
-                0.22,
-                0.6,
-                1
-              ],
-              "skyboxBlur" : 0,
-              "skyboxVisible" : true,
-              "type" : "Environment"
+              "type" : "Transform"
             },
             {
               "lightData" : {
@@ -55,26 +53,28 @@
               "type" : "LightSource"
             },
             {
-              "priority" : 0,
-              "transformMatrix" : [
-                0.7071068,
-                1.4901161e-08,
-                -0.7071068,
-                0,
-                0.105539024,
-                0.9887988,
-                0.10553903,
-                0,
-                0.6991864,
-                -0.14925468,
-                0.6991863,
-                0,
-                0,
-                5,
-                0,
+              "groundColor" : [
+                0.04,
+                0.035,
+                0.025,
                 1
               ],
-              "type" : "Transform"
+              "priority" : 0,
+              "skyHorizonColor" : [
+                0.55,
+                0.65,
+                0.8,
+                1
+              ],
+              "skyZenithColor" : [
+                0.06,
+                0.22,
+                0.6,
+                1
+              ],
+              "skyboxBlur" : 0,
+              "skyboxVisible" : true,
+              "type" : "Environment"
             }
           ],
           "enabled" : true,
@@ -90,6 +90,36 @@
                 {
                   "children" : [],
                   "components" : [
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    },
+                    {
+                      "path" : "6c64246c83206d4d-0.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
                     {
                       "priority" : 0,
                       "transformMatrix" : [
@@ -111,13 +141,17 @@
                         1
                       ],
                       "type" : "Transform"
-                    },
-                    {
-                      "path" : "6c64246c83206d4d-0.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Cube",
-                      "type" : "Drawable"
-                    },
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "dc500517-c4b3-415a-8d44-b2b4cf295ece",
+                  "name" : "Cube",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
                     {
                       "friction" : 0.5,
                       "height" : 2,
@@ -141,17 +175,13 @@
                         1
                       ],
                       "type" : "Collider"
-                    }
-                  ],
-                  "enabled" : true,
-                  "id" : "dc500517-c4b3-415a-8d44-b2b4cf295ece",
-                  "name" : "Cube",
-                  "steady" : false,
-                  "type" : "Node"
-                },
-                {
-                  "children" : [],
-                  "components" : [
+                    },
+                    {
+                      "path" : "6c64246c83206d4d-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
                     {
                       "priority" : 0,
                       "transformMatrix" : [
@@ -173,13 +203,17 @@
                         1
                       ],
                       "type" : "Transform"
-                    },
-                    {
-                      "path" : "6c64246c83206d4d-1.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Cube",
-                      "type" : "Drawable"
-                    },
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "eafea29e-59da-459c-92cc-6ec48524894c",
+                  "name" : "Cube copy",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
                     {
                       "friction" : 0.5,
                       "height" : 2,
@@ -203,17 +237,13 @@
                         1
                       ],
                       "type" : "Collider"
-                    }
-                  ],
-                  "enabled" : true,
-                  "id" : "eafea29e-59da-459c-92cc-6ec48524894c",
-                  "name" : "Cube copy",
-                  "steady" : false,
-                  "type" : "Node"
-                },
-                {
-                  "children" : [],
-                  "components" : [
+                    },
+                    {
+                      "path" : "6c64246c83206d4d-2.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
                     {
                       "priority" : 0,
                       "transformMatrix" : [
@@ -235,13 +265,17 @@
                         1
                       ],
                       "type" : "Transform"
-                    },
-                    {
-                      "path" : "6c64246c83206d4d-2.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Cube",
-                      "type" : "Drawable"
-                    },
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "adb141d6-3b91-4454-9d45-779a19331dbf",
+                  "name" : "Cube copy",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
                     {
                       "friction" : 0.5,
                       "height" : 2,
@@ -265,17 +299,13 @@
                         1
                       ],
                       "type" : "Collider"
-                    }
-                  ],
-                  "enabled" : true,
-                  "id" : "adb141d6-3b91-4454-9d45-779a19331dbf",
-                  "name" : "Cube copy",
-                  "steady" : false,
-                  "type" : "Node"
-                },
-                {
-                  "children" : [],
-                  "components" : [
+                    },
+                    {
+                      "path" : "6c64246c83206d4d-3.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
                     {
                       "priority" : 0,
                       "transformMatrix" : [
@@ -297,36 +327,6 @@
                         1
                       ],
                       "type" : "Transform"
-                    },
-                    {
-                      "path" : "6c64246c83206d4d-3.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Cube",
-                      "type" : "Drawable"
-                    },
-                    {
-                      "friction" : 0.5,
-                      "height" : 2,
-                      "kind" : "Box",
-                      "offset" : [
-                        0,
-                        0,
-                        0
-                      ],
-                      "priority" : 0,
-                      "radius" : 0.5,
-                      "restitution" : 0,
-                      "rotation" : [
-                        0,
-                        0,
-                        0
-                      ],
-                      "size" : [
-                        1,
-                        1,
-                        1
-                      ],
-                      "type" : "Collider"
                     }
                   ],
                   "enabled" : true,
@@ -337,6 +337,34 @@
                 }
               ],
               "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    -0.5049278,
+                    0,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "path" : "floor.bg2",
+                  "priority" : 0,
+                  "resourceName" : "Floor",
+                  "type" : "Drawable"
+                },
                 {
                   "friction" : 0.5,
                   "height" : 2,
@@ -360,34 +388,6 @@
                     50
                   ],
                   "type" : "Collider"
-                },
-                {
-                  "path" : "floor.bg2",
-                  "priority" : 0,
-                  "resourceName" : "Floor",
-                  "type" : "Drawable"
-                },
-                {
-                  "priority" : 0,
-                  "transformMatrix" : [
-                    1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    1,
-                    0,
-                    0,
-                    -0.5049278,
-                    0,
-                    1
-                  ],
-                  "type" : "Transform"
                 }
               ],
               "enabled" : true,
@@ -401,18 +401,6 @@
                 {
                   "children" : [],
                   "components" : [
-                    {
-                      "cameraData" : {
-                        "projection" : {
-                          "far" : 150,
-                          "fov" : 60,
-                          "near" : 0.1,
-                          "type" : "PerspectiveProjection"
-                        }
-                      },
-                      "priority" : 0,
-                      "type" : "Camera"
-                    },
                     {
                       "priority" : 0,
                       "transformMatrix" : [
@@ -434,6 +422,18 @@
                         1
                       ],
                       "type" : "Transform"
+                    },
+                    {
+                      "cameraData" : {
+                        "projection" : {
+                          "far" : 150,
+                          "fov" : 60,
+                          "near" : 0.1,
+                          "type" : "PerspectiveProjection"
+                        }
+                      },
+                      "priority" : 0,
+                      "type" : "Camera"
                     }
                   ],
                   "enabled" : true,
@@ -445,28 +445,6 @@
                 {
                   "children" : [],
                   "components" : [
-                    {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        2.6520996,
-                        -0.26245168,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
                     {
                       "lightData" : {
                         "affectsReflections" : true,
@@ -488,6 +466,28 @@
                       },
                       "priority" : 0,
                       "type" : "LightSource"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        2.6520996,
+                        -0.26245168,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -498,6 +498,44 @@
                 }
               ],
               "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0.05,
+                    0,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "jumpKey" : "Space",
+                  "pitchLimit" : 85,
+                  "priority" : 0,
+                  "sensitivity" : 0.12,
+                  "speed" : 3,
+                  "type" : "FirstPersonController"
+                },
+                {
+                  "jumpSpeed" : 5,
+                  "maxSlopeDegrees" : 45,
+                  "priority" : 0,
+                  "stepHeight" : 0.3,
+                  "triggerMask" : "00000001",
+                  "type" : "CharacterController"
+                },
                 {
                   "friction" : 0.5,
                   "height" : 1.8,
@@ -521,44 +559,6 @@
                     1
                   ],
                   "type" : "Collider"
-                },
-                {
-                  "jumpKey" : "Space",
-                  "pitchLimit" : 85,
-                  "priority" : 0,
-                  "sensitivity" : 0.12,
-                  "speed" : 3,
-                  "type" : "FirstPersonController"
-                },
-                {
-                  "jumpSpeed" : 5,
-                  "maxSlopeDegrees" : 45,
-                  "priority" : 0,
-                  "stepHeight" : 0.3,
-                  "triggerMask" : "00000001",
-                  "type" : "CharacterController"
-                },
-                {
-                  "priority" : 0,
-                  "transformMatrix" : [
-                    1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    1,
-                    0,
-                    0,
-                    0.05,
-                    0,
-                    1
-                  ],
-                  "type" : "Transform"
                 }
               ],
               "enabled" : true,
@@ -572,6 +572,34 @@
                 {
                   "children" : [],
                   "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "intensity" : 37.588,
+                      "priority" : 0,
+                      "target" : "ad2b5f4c-25a0-49e5-b23a-b35d223d0d86",
+                      "type" : "bg2e_sdk_example.LightTrigger"
+                    },
                     {
                       "height" : 2,
                       "kind" : "Sphere",
@@ -594,34 +622,6 @@
                       ],
                       "triggerMask" : "00000001",
                       "type" : "Trigger"
-                    },
-                    {
-                      "intensity" : 37.588,
-                      "priority" : 0,
-                      "target" : "ad2b5f4c-25a0-49e5-b23a-b35d223d0d86",
-                      "type" : "bg2e_sdk_example.LightTrigger"
-                    },
-                    {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1
-                      ],
-                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -633,28 +633,32 @@
               ],
               "components" : [
                 {
-                  "allowSleep" : true,
-                  "angularDamping" : 0.05,
-                  "angularVelocity" : [
-                    0,
-                    0,
-                    0
-                  ],
-                  "density" : 1000,
-                  "friction" : 0.5,
-                  "linearDamping" : 0.05,
-                  "linearVelocity" : [
-                    0,
-                    0,
-                    0
-                  ],
-                  "mass" : 1,
-                  "mode" : "Dynamic",
                   "priority" : 0,
-                  "restitution" : 0,
-                  "triggerMask" : "fffffffe",
-                  "type" : "RigidBody",
-                  "useDensity" : false
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    2,
+                    -4,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "path" : "cube.bg2",
+                  "priority" : 0,
+                  "resourceName" : "Red Cube",
+                  "type" : "Drawable"
                 },
                 {
                   "friction" : 0.5,
@@ -681,32 +685,28 @@
                   "type" : "Collider"
                 },
                 {
-                  "path" : "cube.bg2",
-                  "priority" : 0,
-                  "resourceName" : "Red Cube",
-                  "type" : "Drawable"
-                },
-                {
-                  "priority" : 0,
-                  "transformMatrix" : [
-                    1,
+                  "allowSleep" : true,
+                  "angularDamping" : 0.05,
+                  "angularVelocity" : [
                     0,
                     0,
-                    0,
-                    0,
-                    1,
-                    0,
-                    0,
-                    0,
-                    0,
-                    1,
-                    0,
-                    0,
-                    2,
-                    -4,
-                    1
+                    0
                   ],
-                  "type" : "Transform"
+                  "density" : 1000,
+                  "friction" : 0.5,
+                  "linearDamping" : 0.05,
+                  "linearVelocity" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "mass" : 1,
+                  "mode" : "Dynamic",
+                  "priority" : 0,
+                  "restitution" : 0,
+                  "triggerMask" : "fffffffe",
+                  "type" : "RigidBody",
+                  "useDensity" : false
                 }
               ],
               "enabled" : true,
@@ -719,26 +719,10 @@
               "children" : [],
               "components" : [
                 {
+                  "path" : "6e67303d5dfd8336-0.bg2",
                   "priority" : 0,
-                  "transformMatrix" : [
-                    -8.78116e-09,
-                    -0.20088953,
-                    -8.78116e-09,
-                    0,
-                    0,
-                    -8.78116e-09,
-                    0.20088953,
-                    0,
-                    -0.20088954,
-                    8.781161e-09,
-                    5.2339796e-16,
-                    0,
-                    3.540069,
-                    1.5032043,
-                    -4.055484,
-                    1
-                  ],
-                  "type" : "Transform"
+                  "resourceName" : "Plane",
+                  "type" : "Drawable"
                 },
                 {
                   "amplitude" : 0.6,
@@ -750,10 +734,26 @@
                   "type" : "bg2e_sdk_example.AxisMotion"
                 },
                 {
-                  "path" : "6e67303d5dfd8336-0.bg2",
                   "priority" : 0,
-                  "resourceName" : "Plane",
-                  "type" : "Drawable"
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    4.948355,
+                    1.7993681,
+                    -4.2527046,
+                    1
+                  ],
+                  "type" : "Transform"
                 }
               ],
               "enabled" : true,
@@ -767,34 +767,6 @@
                 {
                   "children" : [],
                   "components" : [
-                    {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        0.09632764,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        -0.1,
-                        0,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
-                    {
-                      "path" : "a0a6371d6b916165-1.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Cube",
-                      "type" : "Drawable"
-                    },
                     {
                       "friction" : 0.5,
                       "height" : 2,
@@ -818,6 +790,34 @@
                         1
                       ],
                       "type" : "Collider"
+                    },
+                    {
+                      "path" : "a0a6371d6b916165-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.09632764,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        -0.1,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -830,26 +830,10 @@
                   "children" : [],
                   "components" : [
                     {
+                      "despawnDelay" : 0,
+                      "launcher" : "2ea9d5d8-8181-425b-8bb4-9077bdfd8d54",
                       "priority" : 0,
-                      "transformMatrix" : [
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0.5,
-                        0,
-                        1
-                      ],
-                      "type" : "Transform"
+                      "type" : "bg2e_sdk_example.BallRemoval"
                     },
                     {
                       "height" : 2,
@@ -875,10 +859,26 @@
                       "type" : "Trigger"
                     },
                     {
-                      "despawnDelay" : 0,
-                      "launcher" : "2ea9d5d8-8181-425b-8bb4-9077bdfd8d54",
                       "priority" : 0,
-                      "type" : "bg2e_sdk_example.BallRemoval"
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0.5,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -890,28 +890,6 @@
                 {
                   "children" : [],
                   "components" : [
-                    {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        -4.371139e-08,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0.99999994,
-                        0,
-                        0,
-                        -1,
-                        0,
-                        -4.371139e-08,
-                        0,
-                        0.49999997,
-                        0.79144794,
-                        0.012678585,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
                     {
                       "material" : {
                         "albedo" : [
@@ -1011,17 +989,7 @@
                         "wrapMode" : "word"
                       },
                       "type" : "Text"
-                    }
-                  ],
-                  "enabled" : true,
-                  "id" : "f4a1f997-8042-4961-a6ca-dac8bbf4aa49",
-                  "name" : "Despawn text",
-                  "steady" : false,
-                  "type" : "Node"
-                },
-                {
-                  "children" : [],
-                  "components" : [
+                    },
                     {
                       "priority" : 0,
                       "transformMatrix" : [
@@ -1038,12 +1006,22 @@
                         -4.371139e-08,
                         0,
                         0.49999997,
-                        0.39144793,
+                        0.79144794,
                         0.012678585,
                         1
                       ],
                       "type" : "Transform"
-                    },
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "f4a1f997-8042-4961-a6ca-dac8bbf4aa49",
+                  "name" : "Despawn text",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
                     {
                       "material" : {
                         "albedo" : [
@@ -1143,6 +1121,28 @@
                         "wrapMode" : "word"
                       },
                       "type" : "Text"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        -4.371139e-08,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0.99999994,
+                        0,
+                        0,
+                        -1,
+                        0,
+                        -4.371139e-08,
+                        0,
+                        0.49999997,
+                        0.39144793,
+                        0.012678585,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -1188,34 +1188,6 @@
                   "children" : [],
                   "components" : [
                     {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        0.08543495,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        -0.1,
-                        0,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
-                    {
-                      "path" : "a0a6371d6b916165-2.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Cube",
-                      "type" : "Drawable"
-                    },
-                    {
                       "friction" : 0.5,
                       "height" : 2,
                       "kind" : "Box",
@@ -1238,6 +1210,34 @@
                         1
                       ],
                       "type" : "Collider"
+                    },
+                    {
+                      "path" : "a0a6371d6b916165-2.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.08543495,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        -0.1,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -1250,10 +1250,27 @@
                   "children" : [],
                   "components" : [
                     {
-                      "initialSpeed" : 15,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
                       "priority" : 0,
-                      "target" : "09b8fd70-4b9e-4513-bb58-8553c55895d0",
-                      "type" : "bg2e_sdk_example.BallLauncher"
+                      "radius" : 0.5,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "triggerMask" : "00000001",
+                      "type" : "Trigger"
                     },
                     {
                       "priority" : 0,
@@ -1278,27 +1295,10 @@
                       "type" : "Transform"
                     },
                     {
-                      "height" : 2,
-                      "kind" : "Box",
-                      "offset" : [
-                        0,
-                        0,
-                        0
-                      ],
+                      "initialSpeed" : 15,
                       "priority" : 0,
-                      "radius" : 0.5,
-                      "rotation" : [
-                        0,
-                        0,
-                        0
-                      ],
-                      "size" : [
-                        1,
-                        1,
-                        1
-                      ],
-                      "triggerMask" : "00000001",
-                      "type" : "Trigger"
+                      "target" : "09b8fd70-4b9e-4513-bb58-8553c55895d0",
+                      "type" : "bg2e_sdk_example.BallLauncher"
                     }
                   ],
                   "enabled" : true,
@@ -1310,28 +1310,6 @@
                 {
                   "children" : [],
                   "components" : [
-                    {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        -4.371139e-08,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0.99999994,
-                        0,
-                        0,
-                        -1,
-                        0,
-                        -4.371139e-08,
-                        0,
-                        0.49999997,
-                        0.79144794,
-                        0.012678585,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
                     {
                       "material" : {
                         "albedo" : [
@@ -1431,6 +1409,28 @@
                         "wrapMode" : "word"
                       },
                       "type" : "Text"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        -4.371139e-08,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0.99999994,
+                        0,
+                        0,
+                        -1,
+                        0,
+                        -4.371139e-08,
+                        0,
+                        0.49999997,
+                        0.79144794,
+                        0.012678585,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -1443,28 +1443,6 @@
                   "children" : [],
                   "components" : [
                     {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        -4.371139e-08,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0.99999994,
-                        0,
-                        0,
-                        -1,
-                        0,
-                        -4.371139e-08,
-                        0,
-                        0.49999997,
-                        0.39144793,
-                        0.012678585,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
-                    {
                       "material" : {
                         "albedo" : [
                           1,
@@ -1563,6 +1541,28 @@
                         "wrapMode" : "word"
                       },
                       "type" : "Text"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        -4.371139e-08,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0.99999994,
+                        0,
+                        0,
+                        -1,
+                        0,
+                        -4.371139e-08,
+                        0,
+                        0.49999997,
+                        0.39144793,
+                        0.012678585,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -1575,28 +1575,6 @@
                   "children" : [],
                   "components" : [
                     {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        -4.371139e-08,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0.99999994,
-                        0,
-                        0,
-                        -1,
-                        0,
-                        -4.371139e-08,
-                        0,
-                        0.49999997,
-                        0.39144793,
-                        0.012678585,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
-                    {
                       "material" : {
                         "albedo" : [
                           1,
@@ -1695,6 +1673,28 @@
                         "wrapMode" : "word"
                       },
                       "type" : "Text"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        -4.371139e-08,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0.99999994,
+                        0,
+                        0,
+                        -1,
+                        0,
+                        -4.371139e-08,
+                        0,
+                        0.49999997,
+                        0.39144793,
+                        0.012678585,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -1740,28 +1740,6 @@
                   "children" : [],
                   "components" : [
                     {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0,
-                        0,
-                        0,
-                        1,
-                        0,
-                        0.5988248,
-                        1.0808921,
-                        0.025618566,
-                        1
-                      ],
-                      "type" : "Transform"
-                    },
-                    {
                       "lightData" : {
                         "affectsReflections" : true,
                         "castShadows" : true,
@@ -1782,6 +1760,28 @@
                       },
                       "priority" : 0,
                       "type" : "LightSource"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0.5988248,
+                        1.0808921,
+                        0.025618566,
+                        1
+                      ],
+                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -1792,29 +1792,6 @@
                 }
               ],
               "components" : [
-                {
-                  "height" : 2,
-                  "kind" : "Box",
-                  "offset" : [
-                    0,
-                    0,
-                    0
-                  ],
-                  "priority" : 0,
-                  "radius" : 0.5,
-                  "rotation" : [
-                    0,
-                    0,
-                    0
-                  ],
-                  "size" : [
-                    1,
-                    1,
-                    1
-                  ],
-                  "triggerMask" : "00000001",
-                  "type" : "Trigger"
-                },
                 {
                   "priority" : 0,
                   "transformMatrix" : [
@@ -1842,6 +1819,29 @@
                   "priority" : 0,
                   "target" : "0eb66f5a-64df-46d9-9ed4-5368d3b0df6b",
                   "type" : "bg2e_sdk_example.LightTrigger"
+                },
+                {
+                  "height" : 2,
+                  "kind" : "Box",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    1,
+                    1,
+                    1
+                  ],
+                  "triggerMask" : "00000001",
+                  "type" : "Trigger"
                 }
               ],
               "enabled" : true,
@@ -1855,6 +1855,34 @@
                 {
                   "children" : [],
                   "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        0.42105156,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.42105156,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.42105156,
+                        0,
+                        0,
+                        -0.44127542,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "3feda2ddcd19bff-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cylinder",
+                      "type" : "Drawable"
+                    },
                     {
                       "friction" : 0.5,
                       "height" : 1.01,
@@ -1878,34 +1906,6 @@
                         1
                       ],
                       "type" : "Collider"
-                    },
-                    {
-                      "path" : "3feda2ddcd19bff-1.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Cylinder",
-                      "type" : "Drawable"
-                    },
-                    {
-                      "priority" : 0,
-                      "transformMatrix" : [
-                        0.42105156,
-                        0,
-                        0,
-                        0,
-                        0,
-                        0.42105156,
-                        0,
-                        0,
-                        0,
-                        0,
-                        0.42105156,
-                        0,
-                        0,
-                        -0.44127542,
-                        0,
-                        1
-                      ],
-                      "type" : "Transform"
                     }
                   ],
                   "enabled" : true,
@@ -1917,12 +1917,6 @@
                 {
                   "children" : [],
                   "components" : [
-                    {
-                      "path" : "bb41d99590da71d3-1.bg2",
-                      "priority" : 0,
-                      "resourceName" : "Sphere",
-                      "type" : "Drawable"
-                    },
                     {
                       "priority" : 0,
                       "transformMatrix" : [
@@ -1944,6 +1938,12 @@
                         1
                       ],
                       "type" : "Transform"
+                    },
+                    {
+                      "path" : "bb41d99590da71d3-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Sphere",
+                      "type" : "Drawable"
                     }
                   ],
                   "enabled" : true,
@@ -1986,16 +1986,6 @@
           ],
           "components" : [
             {
-              "gravity" : [
-                0,
-                -9.8,
-                0
-              ],
-              "priority" : 0,
-              "suspensionDistance" : 0,
-              "type" : "PhysicsDomain"
-            },
-            {
               "priority" : 0,
               "transformMatrix" : [
                 1,
@@ -2016,6 +2006,16 @@
                 1
               ],
               "type" : "Transform"
+            },
+            {
+              "gravity" : [
+                0,
+                -9.8,
+                0
+              ],
+              "priority" : 0,
+              "suspensionDistance" : 0,
+              "type" : "PhysicsDomain"
             }
           ],
           "enabled" : true,
@@ -2028,25 +2028,13 @@
           "children" : [],
           "components" : [
             {
-              "cameraData" : {
-                "projection" : {
-                  "far" : 150,
-                  "fov" : 60,
-                  "near" : 0.1,
-                  "type" : "PerspectiveProjection"
-                }
-              },
-              "priority" : 0,
-              "type" : "Camera"
-            },
-            {
               "center" : [
-                -34.837738,
-                -1.8244871,
-                -33.357895
+                4.8846765,
+                2.4026313,
+                -4.2610297
               ],
               "displacementSpeed" : 0.1,
-              "distance" : 11.984369,
+              "distance" : 9.311658,
               "enabled" : true,
               "maxDistance" : 300,
               "maxPitch" : 85,
@@ -2073,8 +2061,8 @@
                 "right" : false
               },
               "rotation" : [
-                30.500025,
-                -45.000122
+                11.000001,
+                -344.50003
               ],
               "rotationSpeed" : 0.2,
               "type" : "OrbitCameraController",
@@ -2088,24 +2076,36 @@
             {
               "priority" : 0,
               "transformMatrix" : [
-                0.7071053,
+                0.9636305,
                 0,
-                0.70710826,
+                -0.2672381,
                 0,
-                0.35888484,
-                0.86162895,
-                -0.35888332,
+                -0.05099144,
+                0.98162717,
+                -0.18386938,
                 0,
-                -0.60926497,
-                0.50753874,
-                0.6092624,
+                0.26232818,
+                0.19080901,
+                0.9459259,
                 0,
-                -42.139393,
-                4.2580442,
-                -26.056269,
+                7.327387,
+                4.1793795,
+                4.547108,
                 1
               ],
               "type" : "Transform"
+            },
+            {
+              "cameraData" : {
+                "projection" : {
+                  "far" : 150,
+                  "fov" : 60,
+                  "near" : 0.1,
+                  "type" : "PerspectiveProjection"
+                }
+              },
+              "priority" : 0,
+              "type" : "Camera"
             }
           ],
           "enabled" : true,
@@ -2116,6 +2116,21 @@
         }
       ],
       "components" : [
+        {
+          "fonts" : [
+            {
+              "faceIndex" : 0,
+              "identifier" : "default",
+              "notices" : [
+                "6c64246c83206d4d-5.txt",
+                "6c64246c83206d4d-6.md"
+              ],
+              "path" : "6c64246c83206d4d-7.ttf"
+            }
+          ],
+          "priority" : 0,
+          "type" : "TextFonts"
+        },
         {
           "priority" : 0,
           "transformMatrix" : [
@@ -2137,21 +2152,6 @@
             1
           ],
           "type" : "Transform"
-        },
-        {
-          "fonts" : [
-            {
-              "faceIndex" : 0,
-              "identifier" : "default",
-              "notices" : [
-                "6c64246c83206d4d-5.txt",
-                "6c64246c83206d4d-6.md"
-              ],
-              "path" : "6c64246c83206d4d-7.ttf"
-            }
-          ],
-          "priority" : 0,
-          "type" : "TextFonts"
         }
       ],
       "enabled" : true,
