@@ -1,0 +1,1221 @@
+{
+  "fileType" : "bg2e::scene",
+  "mainCamera" : "8c1ae257-428c-4918-87b5-a6300fd7cad0",
+  "mainPlayer" : "fc1a954f-407b-46dc-8a30-e4683786fcce",
+  "scene" : [
+    {
+      "children" : [
+        {
+          "children" : [],
+          "components" : [
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                0.7071068,
+                -3.6574759e-09,
+                -0.70710677,
+                0,
+                0.026595987,
+                0.99929243,
+                0.026595976,
+                0,
+                0.70660645,
+                -0.03761241,
+                0.70660645,
+                0,
+                0,
+                5,
+                0,
+                1
+              ],
+              "type" : "Transform"
+            },
+            {
+              "lightData" : {
+                "affectsReflections" : true,
+                "castShadows" : true,
+                "color" : [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "intensity" : 1,
+                "shadowSamples" : 8,
+                "solarDistanceMillionKm" : 149.6,
+                "solarSize" : 1,
+                "sourceSize" : 0.5,
+                "spotAngle" : 22,
+                "spotCutoff" : 14,
+                "type" : "kTypeSun"
+              },
+              "priority" : 0,
+              "type" : "LightSource"
+            },
+            {
+              "groundColor" : [
+                0.04,
+                0.035,
+                0.025,
+                1
+              ],
+              "priority" : 0,
+              "skyHorizonColor" : [
+                0.55,
+                0.65,
+                0.8,
+                1
+              ],
+              "skyZenithColor" : [
+                0.06,
+                0.22,
+                0.6,
+                1
+              ],
+              "skyboxBlur" : 0,
+              "skyboxVisible" : true,
+              "type" : "Environment"
+            }
+          ],
+          "enabled" : true,
+          "id" : "cf83ff69-da98-4163-add3-cb3b0f7d21be",
+          "name" : "Environment and Sun",
+          "steady" : false,
+          "type" : "Node"
+        },
+        {
+          "children" : [
+            {
+              "children" : [],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    -0.1,
+                    0,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "path" : "floor.bg2",
+                  "priority" : 0,
+                  "resourceName" : "Floor",
+                  "type" : "Drawable"
+                },
+                {
+                  "friction" : 0.5,
+                  "height" : 2,
+                  "kind" : "Box",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "restitution" : 0,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    50,
+                    0.2,
+                    50
+                  ],
+                  "type" : "Collider"
+                }
+              ],
+              "enabled" : true,
+              "id" : "31a1347c-f3db-4d52-a2c2-e9ab312c888b",
+              "name" : "Floor",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1.6,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "cameraData" : {
+                        "projection" : {
+                          "far" : 150,
+                          "fov" : 60,
+                          "near" : 0.1,
+                          "type" : "PerspectiveProjection"
+                        }
+                      },
+                      "priority" : 0,
+                      "type" : "Camera"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "2447cd35-1362-4cd6-b0ac-e2386dfac20b",
+                  "name" : "Camera",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "lightData" : {
+                        "affectsReflections" : true,
+                        "castShadows" : true,
+                        "color" : [
+                          0.9240506,
+                          0.7336931,
+                          0.13256423,
+                          1
+                        ],
+                        "intensity" : 37.588,
+                        "shadowSamples" : 16,
+                        "solarDistanceMillionKm" : 149.6,
+                        "solarSize" : 1,
+                        "sourceSize" : 0.08,
+                        "spotAngle" : 22,
+                        "spotCutoff" : 14,
+                        "type" : "kTypePoint"
+                      },
+                      "priority" : 0,
+                      "type" : "LightSource"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        2.6520996,
+                        -0.26245168,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "ad2b5f4c-25a0-49e5-b23a-b35d223d0d86",
+                  "name" : "Light",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0.05,
+                    0,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "jumpKey" : "Space",
+                  "pitchLimit" : 85,
+                  "priority" : 0,
+                  "sensitivity" : 0.12,
+                  "speed" : 3,
+                  "type" : "FirstPersonController"
+                },
+                {
+                  "jumpSpeed" : 5,
+                  "maxSlopeDegrees" : 45,
+                  "priority" : 0,
+                  "stepHeight" : 0.3,
+                  "triggerMask" : "00000001",
+                  "type" : "CharacterController"
+                },
+                {
+                  "friction" : 0.5,
+                  "height" : 1.8,
+                  "kind" : "Capsule",
+                  "offset" : [
+                    0,
+                    0.9,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.3,
+                  "restitution" : 0,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    1,
+                    1,
+                    1
+                  ],
+                  "type" : "Collider"
+                }
+              ],
+              "enabled" : true,
+              "id" : "fc1a954f-407b-46dc-8a30-e4683786fcce",
+              "name" : "Player",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "intensity" : 37.588,
+                      "priority" : 0,
+                      "target" : "ad2b5f4c-25a0-49e5-b23a-b35d223d0d86",
+                      "type" : "bg2e_sdk_example.LightTrigger"
+                    },
+                    {
+                      "height" : 2,
+                      "kind" : "Sphere",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 1.94,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "triggerMask" : "00000001",
+                      "type" : "Trigger"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "16728fe3-97d6-4937-a329-74bb2f53eb6f",
+                  "name" : "trigger",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    2,
+                    -4,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "path" : "cube.bg2",
+                  "priority" : 0,
+                  "resourceName" : "Red Cube",
+                  "type" : "Drawable"
+                },
+                {
+                  "friction" : 0.5,
+                  "height" : 2,
+                  "kind" : "Box",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "restitution" : 0,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    1,
+                    1,
+                    1
+                  ],
+                  "type" : "Collider"
+                },
+                {
+                  "allowSleep" : true,
+                  "angularDamping" : 0.05,
+                  "angularVelocity" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "density" : 1000,
+                  "friction" : 0.5,
+                  "linearDamping" : 0.05,
+                  "linearVelocity" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "mass" : 1,
+                  "mode" : "Dynamic",
+                  "priority" : 0,
+                  "restitution" : 0,
+                  "triggerMask" : "fffffffe",
+                  "type" : "RigidBody",
+                  "useDensity" : false
+                }
+              ],
+              "enabled" : true,
+              "id" : "4d4efcfa-718c-461b-b3cc-bde5842cf830",
+              "name" : "Red Cube",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [],
+              "components" : [
+                {
+                  "path" : "6e67303d5dfd8336-0.bg2",
+                  "priority" : 0,
+                  "resourceName" : "Plane",
+                  "type" : "Drawable"
+                },
+                {
+                  "amplitude" : 0.6,
+                  "angularSpeed" : 60.1,
+                  "axis" : 1,
+                  "frequency" : 0.6,
+                  "preview" : 0,
+                  "priority" : 0,
+                  "type" : "bg2e_sdk_example.AxisMotion"
+                },
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    -8.78116e-09,
+                    -0.20088953,
+                    -8.78116e-09,
+                    0,
+                    0,
+                    -8.78116e-09,
+                    0.20088953,
+                    0,
+                    -0.20088954,
+                    8.781161e-09,
+                    5.2339796e-16,
+                    0,
+                    3.540069,
+                    1.5032043,
+                    -4.055484,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "55cb0844-f171-4a61-80ab-a92d99b6e517",
+              "name" : "Sign",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    },
+                    {
+                      "path" : "a0a6371d6b916165-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.09632764,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        -0.1,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "5bed59fd-afc3-4732-9b43-3a16e8b02e29",
+                  "name" : "Marker",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "despawnDelay" : 0.4,
+                      "launcher" : "2ea9d5d8-8181-425b-8bb4-9077bdfd8d54",
+                      "priority" : 0,
+                      "type" : "bg2e_sdk_example.BallRemoval"
+                    },
+                    {
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "triggerMask" : "00000001",
+                      "type" : "Trigger"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0.5,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "fdaf062d-17fa-4a86-b52a-41b9ee1d098f",
+                  "name" : "trigger",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    6.6237326,
+                    0.14019042,
+                    4.321124,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "1fb09065-9335-4952-9b91-98053b996b68",
+              "name" : "Despawn Ball Zone",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    },
+                    {
+                      "path" : "a0a6371d6b916165-2.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.08543495,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        -0.1,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "b6bfd5ee-7d4a-4494-9ac3-2786b628e866",
+                  "name" : "Marker",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "triggerMask" : "00000001",
+                      "type" : "Trigger"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0.5,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "initialSpeed" : 20,
+                      "priority" : 0,
+                      "target" : "09b8fd70-4b9e-4513-bb58-8553c55895d0",
+                      "type" : "bg2e_sdk_example.BallLauncher"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "2ea9d5d8-8181-425b-8bb4-9077bdfd8d54",
+                  "name" : "trigger",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    6.6237326,
+                    0.14019042,
+                    1.4211237,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "e5875657-72bb-4c99-b691-9634a9e84098",
+              "name" : "Spawn ball zone",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "lightData" : {
+                        "affectsReflections" : true,
+                        "castShadows" : true,
+                        "color" : [
+                          0.25750858,
+                          0.41610876,
+                          0.9535865,
+                          1
+                        ],
+                        "intensity" : 40,
+                        "shadowSamples" : 8,
+                        "solarDistanceMillionKm" : 149.6,
+                        "solarSize" : 1,
+                        "sourceSize" : 0.5,
+                        "spotAngle" : 22,
+                        "spotCutoff" : 14,
+                        "type" : "kTypePoint"
+                      },
+                      "priority" : 0,
+                      "type" : "LightSource"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0.5988248,
+                        1.0808921,
+                        0.025618566,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "0eb66f5a-64df-46d9-9ed4-5368d3b0df6b",
+                  "name" : "Light",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "intensity" : 40,
+                  "priority" : 0,
+                  "target" : "0eb66f5a-64df-46d9-9ed4-5368d3b0df6b",
+                  "type" : "bg2e_sdk_example.LightTrigger"
+                },
+                {
+                  "height" : 2,
+                  "kind" : "Box",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    1,
+                    1,
+                    1
+                  ],
+                  "triggerMask" : "00000001",
+                  "type" : "Trigger"
+                },
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    5.0784197,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1.6652912,
+                    0,
+                    0,
+                    0,
+                    0,
+                    7.806838,
+                    0,
+                    6.6121554,
+                    0.39604488,
+                    2.9243624,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "ca84efdf-960f-4bc4-b1a9-d129e4b2ad47",
+              "name" : "Spawn Light Trigger",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        0.42105156,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.42105156,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.42105156,
+                        0,
+                        0,
+                        0.2,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "3feda2ddcd19bff-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cylinder",
+                      "type" : "Drawable"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "dafadbec-e96a-42be-9d60-9f182cbc27e6",
+                  "name" : "Cylinder",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "bb41d99590da71d3-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Sphere",
+                      "type" : "Drawable"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "fa4cdb41-7c62-4ae5-abf0-a3f4ef12ce6b",
+                  "name" : "Ball visual",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    10.7,
+                    0,
+                    2.7,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "09b8fd70-4b9e-4513-bb58-8553c55895d0",
+              "name" : "Spawn Source",
+              "steady" : false,
+              "type" : "Node"
+            }
+          ],
+          "components" : [
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "type" : "Transform"
+            },
+            {
+              "gravity" : [
+                0,
+                -9.8,
+                0
+              ],
+              "priority" : 0,
+              "suspensionDistance" : 0,
+              "type" : "PhysicsDomain"
+            }
+          ],
+          "enabled" : true,
+          "id" : "013af76a-c8b5-4ac1-bac6-65057f377d09",
+          "name" : "Physics Domain",
+          "steady" : false,
+          "type" : "Node"
+        },
+        {
+          "children" : [],
+          "components" : [
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                0.9935719,
+                0,
+                -0.11320301,
+                0,
+                -0.0513931,
+                0.8910065,
+                -0.45107225,
+                0,
+                0.10086462,
+                0.45399055,
+                0.88527906,
+                0,
+                10.941355,
+                1.863179,
+                4.818345,
+                1
+              ],
+              "type" : "Transform"
+            },
+            {
+              "cameraData" : {
+                "projection" : {
+                  "far" : 150,
+                  "fov" : 60,
+                  "near" : 0.1,
+                  "type" : "PerspectiveProjection"
+                }
+              },
+              "priority" : 0,
+              "type" : "Camera"
+            },
+            {
+              "center" : [
+                10.7,
+                0.776845,
+                2.7
+              ],
+              "displacementSpeed" : 0.1,
+              "distance" : 2.392856,
+              "enabled" : true,
+              "maxDistance" : 24,
+              "maxPitch" : 85,
+              "maxX" : 45,
+              "maxY" : 45,
+              "maxZ" : 45,
+              "minDistance" : 1.1754944e-38,
+              "minFocus" : 2,
+              "minPitch" : -85,
+              "minX" : -45,
+              "minY" : -45,
+              "minZ" : -45,
+              "mouseSmoothingTime" : 0.05,
+              "movementSpeedScale" : 1,
+              "panButtonsButtons" : {
+                "left" : false,
+                "middle" : false,
+                "right" : true
+              },
+              "priority" : 0,
+              "rotateButtons" : {
+                "left" : true,
+                "middle" : false,
+                "right" : false
+              },
+              "rotation" : [
+                27.000002,
+                6.4999886
+              ],
+              "rotationSpeed" : 0.2,
+              "type" : "OrbitCameraController",
+              "wheelSpeed" : 0.4,
+              "zoomButtons" : {
+                "left" : false,
+                "middle" : true,
+                "right" : false
+              }
+            }
+          ],
+          "enabled" : true,
+          "id" : "8c1ae257-428c-4918-87b5-a6300fd7cad0",
+          "name" : "Editor Camera",
+          "steady" : false,
+          "type" : "Node"
+        }
+      ],
+      "components" : [
+        {
+          "priority" : 0,
+          "transformMatrix" : [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "type" : "Transform"
+        }
+      ],
+      "enabled" : true,
+      "id" : "e8ec934e-46f0-4e03-81de-3f4961b12e9b",
+      "name" : "Scene",
+      "steady" : false,
+      "type" : "Node"
+    }
+  ],
+  "version" : {
+    "major" : 1,
+    "minor" : 1,
+    "rev" : 0
+  }
+}
